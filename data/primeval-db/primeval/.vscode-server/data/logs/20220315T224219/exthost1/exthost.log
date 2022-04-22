@@ -1,0 +1,10 @@
+[2022-03-15 22:42:22.860] [exthost] [info] Extension host with pid 298 started
+[2022-03-15 22:42:22.899] [exthost] [info] Lock '/home/primeval/.vscode-server/data/User/workspaceStorage/290e7b6e93c9df279a0235341417d617/vscode.lock': Lock acquired.
+[2022-03-15 22:42:23.028] [exthost] [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: true, activationEvent: '*'
+[2022-03-15 22:42:23.074] [exthost] [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.github
+[2022-03-15 22:42:23.113] [exthost] [info] ExtensionService#_doActivateExtension vscode.ipynb, startup: true, activationEvent: '*'
+[2022-03-15 22:42:23.174] [exthost] [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+[2022-03-15 22:42:23.307] [exthost] [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+[2022-03-15 22:42:23.394] [exthost] [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onStartupFinished'
+[2022-03-15 22:42:23.449] [exthost] [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+[2022-03-15 22:42:23.471] [exthost] [info] Eager extensions activated

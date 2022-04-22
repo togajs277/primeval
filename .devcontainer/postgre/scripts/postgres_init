@@ -1,0 +1,17 @@
+#!/bin/bash
+
+set -e
+
+NB_USER='primeval'
+#add user to postgres 
+usermod -aG postgres "${NB_USER}"
+# change passwd of user ${NB_USER}
+echo "root:Primeval" | chpasswd
+echo "postgres:Primeval" | chpasswd
+echo "${NB_USER}:Primeval" | chpasswd
+
+#su postgres
+#createdb 'primeval'
+#createuser -d -l --password 'primeval'
+##GRANT ALL PRIVILEGES ON DATABASE primeval TO primeval;
+#ALTER ROLE primeval WITH PASSWORD 'Primeval';

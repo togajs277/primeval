@@ -1,0 +1,36 @@
+[2022-03-24 18:04:27.749] [remoteagent] [info] Extension host agent started.
+[2022-03-24 18:04:27.822] [remoteagent] [info] [127.0.0.1][0bbf7c78][ManagementConnection] New connection established.
+[2022-03-24 18:04:29.738] [remoteagent] [info] [127.0.0.1][38b462e4][ExtensionHostConnection] New connection established.
+[2022-03-24 18:04:29.754] [remoteagent] [info] [127.0.0.1][38b462e4][ExtensionHostConnection] <337> Launched Extension Host Process.
+[2022-03-24 18:04:33.492] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 18:04:33.493] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 18:04:37.071] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 18:04:37.073] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 18:04:40.588] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 18:04:40.589] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 18:04:42.786] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 18:04:42.786] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 18:04:44.736] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 18:04:44.737] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 18:04:46.810] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 18:04:46.811] [remoteagent] [error] [File Watcher (universal)] gave up attempting to restart watcher after error: Permission denied
+[2022-03-24 18:18:12.287] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 04:12:15.391] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 08:32:23.091] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 08:56:05.707] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 09:32:37.108] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 10:25:05.992] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 10:37:07.712] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 15:20:10.360] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 15:20:31.504] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 15:25:34.122] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 18:06:01.028] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 19:53:29.398] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-25 23:06:25.617] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-26 06:46:21.628] [remoteagent] [info] [127.0.0.1][0bbf7c78][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[2022-03-26 06:46:21.876] [remoteagent] [info] [127.0.0.1][38b462e4][ExtensionHostConnection] <337> Extension Host Process exited with code: 0, signal: null.
+[2022-03-26 10:12:07.661] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-26 12:43:13.200] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-26 13:15:09.489] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-26 13:15:23.474] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-26 15:08:36.915] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds

@@ -1,0 +1,7 @@
+[2022-03-24 11:32:00.201] [remoteagent] [info] Extension host agent started.
+[2022-03-24 11:32:00.379] [remoteagent] [info] [127.0.0.1][934aed04][ManagementConnection] New connection established.
+[2022-03-24 11:32:01.549] [remoteagent] [info] [127.0.0.1][b2166eee][ExtensionHostConnection] New connection established.
+[2022-03-24 11:32:01.614] [remoteagent] [info] [127.0.0.1][b2166eee][ExtensionHostConnection] <307> Launched Extension Host Process.
+[2022-03-24 11:32:07.212] [remoteagent] [info] [127.0.0.1][934aed04][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[2022-03-24 11:32:07.277] [remoteagent] [info] [127.0.0.1][b2166eee][ExtensionHostConnection] <307> Extension Host Process exited with code: 0, signal: null.
+[2022-03-24 13:17:23.559] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds

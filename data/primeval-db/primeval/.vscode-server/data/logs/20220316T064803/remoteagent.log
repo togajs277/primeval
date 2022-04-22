@@ -1,0 +1,18 @@
+[2022-03-16 06:48:03.805] [remoteagent] [info] Extension host agent started.
+[2022-03-16 06:48:03.901] [remoteagent] [info] [127.0.0.1][db245fdd][ManagementConnection] New connection established.
+[2022-03-16 06:48:06.038] [remoteagent] [info] [127.0.0.1][3334f150][ExtensionHostConnection] New connection established.
+[2022-03-16 06:48:06.061] [remoteagent] [info] [127.0.0.1][3334f150][ExtensionHostConnection] <295> Launched Extension Host Process.
+[2022-03-16 06:48:09.127] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-16 06:48:09.128] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-16 06:48:12.103] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-16 06:48:12.104] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-16 06:48:14.527] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-16 06:48:14.528] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-16 06:48:19.027] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-16 06:48:19.028] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-16 06:48:22.344] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-16 06:48:22.345] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-16 06:48:25.191] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-16 06:48:25.192] [remoteagent] [error] [File Watcher (universal)] gave up attempting to restart watcher after error: Permission denied
+[2022-03-16 08:16:29.447] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds
+[2022-03-16 10:02:20.868] [remoteagent] [warning] No ptyHost heartbeat after 6 seconds

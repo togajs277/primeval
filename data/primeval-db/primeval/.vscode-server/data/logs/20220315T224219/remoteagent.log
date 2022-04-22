@@ -1,0 +1,16 @@
+[2022-03-15 22:42:19.268] [remoteagent] [info] Extension host agent started.
+[2022-03-15 22:42:19.601] [remoteagent] [info] [127.0.0.1][7430d4e5][ManagementConnection] New connection established.
+[2022-03-15 22:42:20.827] [remoteagent] [info] [127.0.0.1][65982d57][ExtensionHostConnection] New connection established.
+[2022-03-15 22:42:20.883] [remoteagent] [info] [127.0.0.1][65982d57][ExtensionHostConnection] <298> Launched Extension Host Process.
+[2022-03-15 22:42:23.634] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-15 22:42:23.637] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-15 22:42:25.087] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-15 22:42:25.088] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-15 22:42:26.368] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-15 22:42:26.369] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-15 22:42:27.576] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-15 22:42:27.577] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-15 22:42:28.802] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-15 22:42:28.802] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-15 22:42:30.060] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-15 22:42:30.061] [remoteagent] [error] [File Watcher (universal)] gave up attempting to restart watcher after error: Permission denied

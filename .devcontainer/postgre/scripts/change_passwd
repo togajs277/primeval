@@ -1,0 +1,15 @@
+#!/bin/bash
+
+set -e
+
+#Create new user
+useradd -l -m -s /bin/bash -N -u "${NB_UID}" "${NB_USER}"
+
+chmod g+w /etc/passwd
+#add user to sudo 
+usermod -aG sudo "${NB_USER}"
+# change passwd of user ${NB_USER}
+echo "${NB_USER}:Primeval" | chpasswd
+echo "root:Primeval" | chpasswd
+#echo "vscode:Primeval" | chpasswd
+

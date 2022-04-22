@@ -1,0 +1,11 @@
+#asgiref
+asgiref==3.5.0
+#autopep8
+Django==4.0.3
+gunicorn
+#psycopg2
+psycopg2-binary==2.9.3
+#pycodestyle
+sqlparse==0.4.2
+#toml
+#uWSGI

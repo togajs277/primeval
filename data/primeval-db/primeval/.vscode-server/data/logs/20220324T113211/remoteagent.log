@@ -1,0 +1,18 @@
+[2022-03-24 11:32:11.711] [remoteagent] [info] Extension host agent started.
+[2022-03-24 11:32:12.215] [remoteagent] [info] [127.0.0.1][a7c706b1][ManagementConnection] New connection established.
+[2022-03-24 11:32:14.389] [remoteagent] [info] [127.0.0.1][d80fe6ee][ExtensionHostConnection] New connection established.
+[2022-03-24 11:32:14.468] [remoteagent] [info] [127.0.0.1][d80fe6ee][ExtensionHostConnection] <751> Launched Extension Host Process.
+[2022-03-24 11:32:23.405] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 11:32:23.407] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 11:32:27.103] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 11:32:27.104] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 11:32:30.029] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 11:32:30.030] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 11:32:33.062] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 11:32:33.063] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 11:32:35.151] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 11:32:35.152] [remoteagent] [error] [File Watcher (universal)] restarting watcher after error: Permission denied
+[2022-03-24 11:32:37.121] [remoteagent] [error] [File Watcher (parcel)] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+[2022-03-24 11:32:37.121] [remoteagent] [error] [File Watcher (universal)] gave up attempting to restart watcher after error: Permission denied
+[2022-03-24 15:02:22.741] [remoteagent] [info] [127.0.0.1][a7c706b1][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[2022-03-24 15:02:22.823] [remoteagent] [info] [127.0.0.1][d80fe6ee][ExtensionHostConnection] <751> Extension Host Process exited with code: 0, signal: null.

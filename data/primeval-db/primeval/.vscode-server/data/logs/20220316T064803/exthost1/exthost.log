@@ -1,0 +1,15 @@
+[2022-03-16 06:48:08.040] [exthost] [info] Extension host with pid 295 started
+[2022-03-16 06:48:08.053] [exthost] [error] Error: EEXIST: file already exists, open '/home/primeval/.vscode-server/data/User/workspaceStorage/290e7b6e93c9df279a0235341417d617/vscode.lock'
+[2022-03-16 06:48:08.058] [exthost] [info] Lock '/home/primeval/.vscode-server/data/User/workspaceStorage/290e7b6e93c9df279a0235341417d617/vscode.lock': Could not acquire lock, checking if the file is stale.
+[2022-03-16 06:48:08.068] [exthost] [info] Lock '/home/primeval/.vscode-server/data/User/workspaceStorage/290e7b6e93c9df279a0235341417d617/vscode.lock': The lock looks stale, waiting for 2s.
+[2022-03-16 06:48:08.187] [exthost] [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: true, activationEvent: '*'
+[2022-03-16 06:48:08.237] [exthost] [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.github
+[2022-03-16 06:48:08.280] [exthost] [info] ExtensionService#_doActivateExtension vscode.ipynb, startup: true, activationEvent: '*'
+[2022-03-16 06:48:10.075] [exthost] [info] Lock '/home/primeval/.vscode-server/data/User/workspaceStorage/290e7b6e93c9df279a0235341417d617/vscode.lock': The lock looks stale even after waiting for 2s.
+[2022-03-16 06:48:10.076] [exthost] [info] Lock '/home/primeval/.vscode-server/data/User/workspaceStorage/290e7b6e93c9df279a0235341417d617/vscode.lock': Deleting a stale lock.
+[2022-03-16 06:48:10.128] [exthost] [info] Lock '/home/primeval/.vscode-server/data/User/workspaceStorage/290e7b6e93c9df279a0235341417d617/vscode.lock': Lock acquired.
+[2022-03-16 06:48:10.193] [exthost] [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+[2022-03-16 06:48:10.315] [exthost] [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+[2022-03-16 06:48:10.395] [exthost] [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onStartupFinished'
+[2022-03-16 06:48:10.451] [exthost] [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+[2022-03-16 06:48:10.474] [exthost] [info] Eager extensions activated
