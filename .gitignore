@@ -1,5 +1,3 @@
-data\primeval-db\primeval\.vscode-server\*
-primeval\core\__pycache__\*
-primeval\core\migrations\__pycache__\*
-primeval\primeval\__pycache__\*
+data\primeval-db\primeval\.vscode-server\
+__pycache__\
 
