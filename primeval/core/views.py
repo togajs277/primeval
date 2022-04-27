@@ -1,8 +1,8 @@
 from django.shortcuts import render, redirect
-from django.contrib.auth.models import User,auth
 from django.http import HttpResponse
 from django.contrib import messages
 from django.contrib.auth import authenticate, login, logout
+from django.contrib.auth.models import User
 from django.contrib.auth.decorators import login_required
 from .forms import (LoginForm, RegisterForm)
 
@@ -68,6 +68,7 @@ def login_view(request):
         return redirect('home')
 
     if request.method == 'POST':
+        #username= request.POST['username']
         email = request.POST.get('email').lower()
         password = request.POST.get('password')
 
@@ -76,6 +77,7 @@ def login_view(request):
         except:
             messages.error(request, 'User does not exist')
 
+        #user = auth.authenticate(request, username=username, email=email, password=password)
         user = authenticate(request, email=email, password=password)
 
         if user is not None:
@@ -125,6 +127,6 @@ def register_view(request):
 
 
 def logout_view(request):
-    auth.logout(request)
+    logout(request)
     return render(request, 'core/home.html')   ## in templates folder
 

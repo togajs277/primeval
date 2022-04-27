@@ -5,6 +5,8 @@
 <!-- Element injected in the BODY element -->
 {% block body_class %} {% endblock body_class %} 
 
+{% if user.is_authenticated %}
+
 {% load static %}
 <!-- Specific Page CSS goes HERE  -->
 {% block stylesheets %}
@@ -138,3 +140,7 @@
 
   </script>
 {% endblock javascripts %}
+
+{% else %}
+<h1>login first to enter site. Thank you.</h1>
+{% endif %}

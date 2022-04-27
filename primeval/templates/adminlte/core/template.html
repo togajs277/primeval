@@ -1,5 +1,7 @@
 {% extends "layouts/base.html" %}
 
+{% if user.is_authenticated %}
+
 {% load static %}
 
 {% block title %} Templates K3 {% endblock title %} 
@@ -126,3 +128,7 @@
   <script src="{% static 'dist/js/demo.js' %}"></script>
 
 {% endblock javascripts %}
+
+{% else %}
+<h1>login first to enter site. Thank you.</h1>
+{% endif %}
