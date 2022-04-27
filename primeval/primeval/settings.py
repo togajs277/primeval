@@ -32,17 +32,19 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
-    'core.apps.CoreConfig',
-#    'equipment_list.apps.EquipmentListConfig',
-#    'lhpp.apps.LhppConfig',
-#    'riksa.apps.RiksaConfig',
-
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    'core.apps.CoreConfig',
+#    'equipment_list.apps.EquipmentListConfig',
+#    'lhpp.apps.LhppConfig',
+#    'riksa.apps.RiksaConfig',
+
+    'users.apps.UsersConfig',
 ]
 
 MIDDLEWARE = [
@@ -161,3 +163,5 @@ MEDIA_ROOT = BASE_DIR / 'media'
 
 # SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 
+LOGIN_REDIRECT_URL = 'home'
+LOGOUT_REDIRECT_URL = 'home'

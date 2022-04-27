@@ -1,16 +1,16 @@
-from django.shortcuts import render
+from django.shortcuts import render, redirect
+from django.contrib.auth.models import User,auth
 from django.http import HttpResponse
 from django.contrib import messages
+from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.decorators import login_required
-from django.contrib.auth.models import User,auth
 from .forms import (LoginForm, RegisterForm)
 
-from .models import (Bidang_K3, 
-    Lhpp, 
+from .models import (Bidang_K3, Lhpp, 
 #    Equipment, 
     Company, Equipment, Riksa, Suket)
-# Create your views here.
 
+# Create your views here.
 def test_view(request):
     return render(request, 'core/data.html')   ## in templates folder
 
@@ -19,6 +19,7 @@ def home_view(request):
 
 @login_required(login_url='login')
 def template_view(request):
+    
     bidangs = Bidang_K3.objects.all()
     lhpps = Lhpp.objects.all()
     context = {'lhpps': lhpps, 'bidangs': bidangs}
@@ -62,6 +63,29 @@ def config_view(request):
     return render(request, 'core/config.html')   ## in templates folder
 
 def login_view(request):
+    page = 'login'
+    if request.user.is_authenticated:
+        return redirect('home')
+
+    if request.method == 'POST':
+        email = request.POST.get('email').lower()
+        password = request.POST.get('password')
+
+        try:
+            user = User.objects.get(email=email)
+        except:
+            messages.error(request, 'User does not exist')
+
+        user = authenticate(request, email=email, password=password)
+
+        if user is not None:
+            login(request, user)
+            return redirect('home')
+        else:
+            messages.error(request, 'Username OR password does not exit')
+
+    context = {'page': page}
+#    return render(request, 'base/login_register.html', context)
     return render(request, 'accounts/login.html')   ## in templates folder
     
 def register_view(request):
