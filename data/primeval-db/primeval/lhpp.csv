@@ -1,4 +1,4 @@
-id;number;name;objek;file;equipment_category_id
+id;number;name;objek;file;bidang_k3_id
 1;1.1 ;1.1 LHPP LISTRIK;LISTRIK;1.1 LHPP LISTRIK.docx;1
 2;1.2 ;1.2 LHPP IPP;IPP;1.2 LHPP IPP.docx;1
 3;2.1 ;2.1 LHPP ELEVATOR;ELEVATOR;2.1 LHPP ELEVATOR.docx;2

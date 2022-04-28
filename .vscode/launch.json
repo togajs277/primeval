@@ -12,7 +12,8 @@
             "program": "${workspaceFolder}\\primeval\\manage.py",
             "args": [
                 "runserver",
-
+                "--noreload",
+                "127.0.0.1:8005",
             ],
             "django": true,
             "console": "integratedTerminal",

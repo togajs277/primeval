@@ -44,7 +44,7 @@ INSTALLED_APPS = [
 #    'lhpp.apps.LhppConfig',
 #    'riksa.apps.RiksaConfig',
 
-    'users.apps.UsersConfig',
+#    'users.apps.UsersConfig',
 ]
 
 MIDDLEWARE = [
@@ -133,7 +133,8 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = 'en-us'
 
-TIME_ZONE = 'UTC'
+#TIME_ZONE = 'UTC'
+TIME_ZONE = 'Asia/Jakarta'
 
 USE_I18N = True
 

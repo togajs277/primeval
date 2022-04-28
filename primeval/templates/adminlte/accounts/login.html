@@ -25,7 +25,7 @@
 
     <div class="login-logo">
         <a target="_blank" rel="noopener noreferrer" 
-           href="/">Primeval</a>
+           href="/">Primeval accounts/login.html</a>
     </div>
 
     <!-- /.login-logo -->
@@ -43,7 +43,7 @@
         <form method="post" action="/">
 
           {% csrf_token %}
-
+          {{ form.as_p }}
           <div class="input-group mb-3">
             <input type="email" class="form-control" placeholder="Email">{{ form.username }}
             <div class="input-group-append">

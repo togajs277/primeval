@@ -43,9 +43,21 @@
               {% endif %}            
           </p>
 
-          <form id='register' role="form" method="post" action="">
+          <form id='register' role="form" method="POST" action="register">
 
             {% csrf_token %}
+            {% for field in form %}
+            <p>
+              {{ field.label_tag }}<br>
+              {{ field }}
+              {% if field.help_text %}
+              <small style="color: grey">{{ field.help_text }}</small>
+              {% endif %}
+              {% for error in field.errors %}
+              <p style="color: red">{{ error }}</p>
+              {% endfor %}
+            </p>
+            {% endfor %}
 
             <div class="input-group mb-3">
               <input type="text" class="form-control" name="username" placeholder="User name">{{ form.username }}
