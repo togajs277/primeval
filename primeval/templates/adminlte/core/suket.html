@@ -57,15 +57,15 @@
                   </thead>
                   <tbody>
                     {% for suket in sukets %}
-                      <tr>
-                        <td>{{ suket.number }}</td>
-                        <td>{{ suket.name }}</td>
-                        <td>{{ suket.institusi }}</td>
-                        <td>{{ suket.tanggal }}</td>
-                        <td>{{ suket.berlaku }}</td>
-                        <td>{{ suket.riksa }}</td>
-                        <td>{{ suket.file }}</td>
-                      </tr>
+                    <tr>
+                      <td><a href="{{ suket.id }}/" class="nav-link">{{ suket.number }}</a></td>
+                      <td><a href="{{ suket.id }}/" class="nav-link">{{ suket.name }}</a></td>
+                      <td>{{ suket.institusi }}</td>
+                      <td>{{ suket.tanggal }}</td>
+                      <td>{{ suket.berlaku }}</td>
+                      <td>{{ suket.riksa }}</td>
+                      <td>{{ suket.file }}</td>
+                    </tr>
                     {% endfor %}
                   </tbody>
                 </table>

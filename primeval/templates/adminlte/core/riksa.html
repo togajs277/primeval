@@ -62,8 +62,8 @@
                   <tbody>
                     {% for riksa in riksas %}
                       <tr>
-                        <td>{{ riksa.number }}</td>
-                        <td>{{ riksa.name }}</td>
+                        <td><a href="{{ riksa.id }}/" class="nav-link">{{ riksa.number }}</a></td>
+                        <td><a href="{{ riksa.id }}/" class="nav-link">{{ riksa.name }}</a></td>
                         <td>{{ riksa.equipment }}</td>
                         <td>{{ riksa.tanggal }}</td>
                         <td>{{ riksa.file }}</td>

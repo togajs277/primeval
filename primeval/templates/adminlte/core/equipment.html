@@ -62,17 +62,17 @@
                   <tbody>
                     {% for equipment in equipments %}
                       <tr>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.number }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.name }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.part_number }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.serial_number }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.manufacturer }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.lhpp }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.company }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.branch }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.plant }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.department }}</a></td>
-                        <td><a href="{{ equipment.id }}/change/" class="nav-link">{{ equipment.location }}</a></td>
+                        <td><a href="{{ equipment.id }}/" class="nav-link">{{ equipment.number }}</a></td>
+                        <td><a href="{{ equipment.id }}/" class="nav-link">{{ equipment.name }}</a></td>
+                        <td>{{ equipment.part_number }}</td>
+                        <td>{{ equipment.serial_number }}</td>
+                        <td>{{ equipment.manufacturer }}</td>
+                        <td>{{ equipment.lhpp }}</td>
+                        <td>{{ equipment.company }}</td>
+                        <td>{{ equipment.branch }}</td>
+                        <td>{{ equipment.plant }}</td>
+                        <td>{{ equipment.department }}</td>
+                        <td>{{ equipment.location }}</td>
                       </tr>
                     {% endfor %}
                   </tbody>

@@ -60,10 +60,9 @@
                   <tbody>
                     {% for company in companies %}
                       <tr>
-                        <td>{{ company.number }}</td>
-                        <td>{{ company.name }}</td>
+                        <td><a href="{{ company.id }}/" class="nav-link">{{ company.number }}</a></td>
+                        <td><a href="{{ company.id }}/" class="nav-link">{{ company.name }}</a></td>
                         <td>{{ company.address }}</td>
-
                       </tr>
                     {% endfor %}
                   </tbody>

@@ -40,12 +40,15 @@
             {% endif %}
         </p>
 
-        <form method="post" action="/">
+        <form method="POST" action="">
 
           {% csrf_token %}
-          {{ form.as_p }}
+
+          {% comment %}
+            {{ form.as_p }}
+          {% endcomment %}
           <div class="input-group mb-3">
-            <input type="email" class="form-control" placeholder="Email">{{ form.username }}
+            <input name="email" type="email" class="form-control" placeholder="Email">{{ form.username }}
             <div class="input-group-append">
               <div class="input-group-text">
                 <span class="fas fa-envelope"></span>
@@ -53,7 +56,7 @@
             </div>
           </div>
           <div class="input-group mb-3">
-            <input type="password" class="form-control" placeholder="Password">{{ form.password }}
+            <input name="password"  type="password" class="form-control" placeholder="Password">{{ form.password }}
             <div class="input-group-append">
               <div class="input-group-text">
                 <span class="fas fa-lock"></span>

@@ -48,7 +48,7 @@
     <div class="card-header" id="heading{{ bidang.id }}">
       <h2 class="mb-0">
         <button class="btn btn-link btn-block text-left" type="button" data-toggle="collapse" data-target="#collapse{{ bidang.id }}" aria-expanded="true" aria-controls="collapse{{ bidang.id }}">
-          <h3>{{ bidang.number }}. {{  bidang }}</h3> 
+          <h3><a href="/bidang/{{ bidang.id }}/change/" class="nav-link">{{ bidang.number }}. {{  bidang }}</a></h3> 
         </button>
       </h2>
     </div>
@@ -58,9 +58,6 @@
         <div class="row bg-primary text-white">
           <div class="col-2">Number</div>
           <div class="col-3">Name</div>
-<!--
-  <div class="col-2">Bidang K3</div>
--->
           <div class="col-2">Objek</div>
           <div class="col-3">File</div>
         </div>
@@ -69,13 +66,10 @@
       {% if lhpp.bidang_k3_id == bidang.id %}
 
         <div class="row">
-          <div class="col-2"><a href="#" class="nav-link">{{ lhpp.number }}</a></div>
-          <div class="col-3"><a href="#" class="nav-link">{{ lhpp.name }}</a></div>
-<!--
-  <div class="col-2"><a href="#" class="nav-link">{{ lhpp.bidang_k3_id }}</a></div>
--->
-          <div class="col-2"><a href="#" class="nav-link">{{ lhpp.objek }}</a></div>
-          <div class="col-3"><a href="#" class="nav-link">{{ lhpp.file }}</a></div>
+          <div class="col-2"><a href="/lhpp/{{ lhpp.id }}/" class="nav-link">{{ lhpp.number }}</a></div>
+          <div class="col-3"><a href="/lhpp/{{ lhpp.id }}/" class="nav-link">{{ lhpp.name }}</a></div>
+          <div class="col-2">{{ lhpp.objek }}</div>
+          <div class="col-3">{{ lhpp.file }}</div>
         </div>
       {% endif %}
     {% endfor %}

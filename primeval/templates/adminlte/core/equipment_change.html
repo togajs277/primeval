@@ -77,7 +77,7 @@
                     <label>Manufacturer</label>
                     <input type="text" class="form-control" value="{{ equipment.manufacturer }}" placeholder="Enter ...">
                   
-                    <label for="lhpp">LHPP</label>
+                    <label for="lhpp_dropdown">LHPP</label>
                     <select name="lhpp_dropdown" id="lhpp" class="form-control select2" style="width: 100%;">
                       {% for lhpp in lhpps %}
                         {% if lhpp.id == equipment.lhpp_id %}
@@ -92,7 +92,7 @@
                 <!-- /.col -->
                 <div class="col-md-6">
                   <div class="form-group">
-                    <label for="company">Company</label>
+                    <label for="company_dropdown">Company</label>
                     <select name="company_dropdown" id="company" class="form-control select2" style="width: 100%;">
                       {% for company in companies %}
                         {% if company.id == equipment.company_id %}

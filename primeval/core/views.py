@@ -1,3 +1,4 @@
+from importlib.resources import path
 from pickle import TRUE
 from django.shortcuts import render, redirect
 from django.http import HttpResponse
@@ -21,47 +22,49 @@ def home_view(request):
 
 #@login_required(login_url='login')
 def template_view(request):
-    bidangs = Bidang_K3.objects.all()
-    lhpps = Lhpp.objects.all()
-    context = {'lhpps': lhpps, 'bidangs': bidangs}
-    return render(request, 'core/template.html', context)   ## in templates folder
+#    page = 'bidang_k3'
+    if request.user.is_authenticated:
+        bidangs = Bidang_K3.objects.all()
+        lhpps = Lhpp.objects.all()
+        context = {'lhpps': lhpps, 'bidangs': bidangs}
+        return render(request, 'core/template.html', context)   ## in templates folder
+    return redirect('login')
+
+def bidang_change_view(request, bidang_id):
+    bidang = Bidang_K3.objects.get(id=bidang_id)
+    context = {'bidang': bidang}
+    return render(request, 'core/bidang_change.html', context)   ## in templates folder
+
+def lhpp_change_view(request, lhpp_id):
+    lhpp = Lhpp.objects.get(id=lhpp_id)
+    context = {'lhpp': lhpp}
+    return render(request, 'core/lhpp_change.html', context)   ## in templates folder
+
 
 #@login_required(login_url='login')
 def company_view(request):
-    page = 'company'
+#    page = 'company'
     if request.user.is_authenticated:
         companies = Company.objects.all()
         context = {'companies': companies}
         return render(request, 'core/company.html', context)   ## in templates folder
-
-    if request.method == 'POST':
-        #username= request.POST['username']
-        email = request.POST.get('email').lower()
-        password = request.POST.get('password')
-
-        try:
-            user = User.objects.get(email=email)
-        except:
-            messages.error(request, 'User does not exist')
-
-        #user = auth.authenticate(request, username=username, email=email, password=password)
-        user = authenticate(request, email=email, password=password)
-
-        if user is not None:
-            login(request, user)
-            return redirect('home')
-        else:
-            messages.error(request, 'Username OR password does not exit')
-
     return redirect('login')
+
+def company_change_view(request, company_id):
+    company = Company.objects.get(id=company_id)
+    context = {'company': company}
+    return render(request, 'core/company_change.html', context)   ## in templates folder
 
 #@login_required(login_url='login')
 def equipment_view(request):
-    equipments = Equipment.objects.all()
-    lhpps = Lhpp.objects.all()
-    companies = Company.objects.all()
-    context = {'equipments': equipments, 'lhpps':lhpps, 'companies': companies}
-    return render(request, 'core/equipment.html', context)   ## in templates folder
+    page = 'equipment'
+    if request.user.is_authenticated:
+        equipments = Equipment.objects.all()
+        lhpps = Lhpp.objects.all()
+        companies = Company.objects.all()
+        context = {'equipments': equipments, 'lhpps':lhpps, 'companies': companies}
+        return render(request, 'core/equipment.html', context)   ## in templates folder
+    return redirect('login')
 
 #@login_required(login_url='login')
 def equipment_change_view(request, equipment_id):
@@ -73,15 +76,66 @@ def equipment_change_view(request, equipment_id):
 
 #@login_required(login_url='login')
 def riksa_view(request):
-    riksas = Riksa.objects.all()
-    context = {'riksas': riksas}
-    return render(request, 'core/riksa.html', context)   ## in templates folder
+#    page = 'riksa'
+    if request.user.is_authenticated:
+        riksas = Riksa.objects.all()
+        context = {'riksas': riksas}
+        return render(request, 'core/riksa.html', context)   ## in templates folder
+    return redirect('login')
+
+def riksa_change_view(request, riksa_id):
+    if request.method == 'POST':
+        riksa_id = riksa_id
+        riksa_number = request.POST.get('input_number')
+        riksa_name = request.POST['input_name']
+        riksa_equipment = request.POST['input_equipment']
+        riksa_tanggal = request.POST['input_tanggal']
+        riksa_file = request.POST['input_file']
+        data = Riksa(id=riksa_id, number=riksa_number, 
+                    name=riksa_name, equipment=riksa_equipment, 
+                    tanggal=riksa_tanggal, file=riksa_file)
+        data.save()
+
+        riksa = Riksa.objects.get(id=riksa_id)
+        equipments = Equipment.objects.all().distinct()
+        context = {'riksa':riksa, 'equipments':equipments}
+        return render(request, 'core/riksa_change.html', context)   ## in templates folder
+    riksa = Riksa.objects.get(id=riksa_id)
+    equipments = Equipment.objects.all()
+    context = {'riksa':riksa, 'equipments':equipments}
+    return render(request, 'core/riksa_change.html', context)   ## in templates folder
 
 #@login_required(login_url='login')
 def suket_view(request):
-    sukets = Suket.objects.all()
-    context = {'sukets': sukets}
-    return render(request, 'core/suket.html', context)   ## in templates folder
+#    page = 'suket'
+    if request.user.is_authenticated:
+        sukets = Suket.objects.all()
+        context = {'sukets': sukets}
+        return render(request, 'core/suket.html', context)   ## in templates folder
+    return redirect('login')
+
+def suket_change_view(request, suket_id):
+    if request.method == 'POST':
+        suket_id = suket_id
+        suket_number = request.POST['input_number']
+        suket_name = request.POST['input_name']
+        suket_institusi = request.POST['input_institusi']
+        suket_tanggal = request.POST['input_tanggal']
+        suket_file = request.POST['input_file']
+        data = Suket(id=suket_id, number=suket_number, 
+                    name=suket_name, institusi=suket_institusi, 
+                    tanggal=suket_tanggal, file=suket_file)
+        data.save()
+
+        suket = Suket.objects.get(id=suket_id)
+        riksas = Riksa.objects.all().distinct()
+        context = {'suket':suket, 'riksas':riksas}
+        return render(request, 'core/suket_change.html', context)   ## in templates folder
+    suket = Suket.objects.get(id=suket_id)
+    riksas = Riksa.objects.all()
+    context = {'suket':suket, 'riksas':riksas}
+    return render(request, 'core/suket_change.html', context)   ## in templates folder
+
 
 def config_view(request):
     return render(request, 'core/config.html')   ## in templates folder
@@ -92,7 +146,6 @@ def login_view(request):
         return redirect('home')
 
     if request.method == 'POST':
-        username= request.POST['username']
         email = request.POST.get('email').lower()
         password = request.POST['password']
 
@@ -101,9 +154,11 @@ def login_view(request):
         except:
             messages.error(request, 'User does not exist')
 
+#     user = request.POST['username']
+
         #user = auth.authenticate(request, username=username, email=email, password=password)
         #user = authenticate(request, email=email, password=password)
-        user = authenticate(request, username=username, password=password)
+        user = authenticate(request, username=user, password=password)
 
         if user is not None:
             login(request, user)
@@ -152,12 +207,12 @@ def register_view(request):
             messages.info(request,'Both passwords do not match')
             return render(request,'accounts/register.html',context)
     else:
-        return render(request,'accounts/register.html',context)
+        return render(request,'accounts/register.html')
 
 def logout_view(request):
     logout(request)
-    #return render(request, 'core/home.html')   ## in templates folder
-    return redirect(request, 'core/home.html')   ## in templates folder
+    return render(request, 'core/home.html')   ## in templates folder
+    #return redirect(request, 'core/home.html')   ## in templates folder
 
 def signup(request):
     if request.method == 'POST':
