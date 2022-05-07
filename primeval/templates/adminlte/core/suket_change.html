@@ -37,7 +37,7 @@
   <!-- Content Wrapper. Contains page content -->
   <div class="content-wrapper">
     
-    <form action="/suket/{{ suket.id }}/change/" method="post">
+    <form action="/suket/{{ suket.id }}/" method="post">
       {% csrf_token %}
       <!-- Content Header (Page header) -->
       <section class="content-header">
@@ -69,15 +69,26 @@
                     <!-- text input -->
                     <label>Institusi</label>
                     <input name="input_institusi" type="text" class="form-control" value="{{ suket.institusi }}" placeholder="Enter ...">
+                                      
+                    <div class="form-group">
+                      <label>Tanggal:</label>
+                        <div class="input-group date" id="reservationdate" data-target-input="nearest">
+                            <input name="input_tanggal" value="{{ suket.tanggal }}" placeholder="Enter ..." type="text" class="form-control datetimepicker-input" data-target="#reservationdate">
+                            <div class="input-group-append" data-target="#reservationdate" data-toggle="datetimepicker">
+                                <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                            </div>
+                        </div>
+                    </div>
                     
-                    <!-- text input -->
-                    <label>Tanggal</label>
-                    <input name="input_tanggal" type="text" class="form-control" value="{{ suket.tanggal }}" placeholder="Enter ...">
-                    
-                    <!-- text input -->
-                    <label>Berlaku</label>
-                    <input name="input_berlaku" type="text" class="form-control" value="{{ suket.berlaku }}" placeholder="Enter ...">  
-                    
+                    <div class="form-group">
+                      <label>Berlaku:</label>
+                        <div class="input-group date" id="reservationdate" data-target-input="nearest">
+                            <input name="input_berlaku" value="{{ suket.berlaku }}" placeholder="Enter ..." type="text" class="form-control datetimepicker-input" data-target="#reservationdate">
+                            <div class="input-group-append" data-target="#reservationdate" data-toggle="datetimepicker">
+                                <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                            </div>
+                        </div>
+                    </div>
                     <!-- text input -->                  
                     <div class="form-group">
                       <label for="input_riksa">Riksa</label>                  
@@ -94,8 +105,10 @@
 
                     <!-- text input -->
                     <label>File</label>
-                    <input id="input_file" type="file" class="form-control" value="{{ suket.file }}" placeholder="Enter ...">
-                 
+                    <div class="form-group">
+                      currently: <a href="{{ suket.file }}/">{{ suket.file }}</a>
+                      <input name="input_file" type="file" class="form-control" value="{{ suket.file }}" placeholder="Enter ...">
+                    </div>                 
                   </div>
                   <!-- /.form-group -->
                 </div>

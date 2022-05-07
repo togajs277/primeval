@@ -1,6 +1,6 @@
 {% extends "layouts/base.html" %}
 
-{% block title %} Equipment Change {% endblock %} 
+{% block title %} Suket add {% endblock %} 
 
 <!-- Element injected in the BODY element -->
 {% block body_class %} {% endblock body_class %} 
@@ -36,174 +36,106 @@
 {% block content %}
   <!-- Content Wrapper. Contains page content -->
   <div class="content-wrapper">
-    <!-- Content Header (Page header) -->
-    <section class="content-header">
-      <div class="container-fluid">
-        <div class="row mb-2">
-          <div class="col-sm-6">
-            <h1>Equipment Change</h1>
-          </div>
-        </div>
-      </div><!-- /.container-fluid -->
-    </section>
-
-    <!-- Main content -->
-    <section class="content">
-      <div class="container-fluid">
-        <!-- SELECT2 EXAMPLE -->
-        <div class="card card-default">
-          <div class="card-header">
-            <h3 class="card-title">Select2 (Default Theme)</h3>
-
-            <div class="card-tools">
-              <button type="button" class="btn btn-tool" data-card-widget="collapse">
-                <i class="fas fa-minus"></i>
-              </button>
-              <button type="button" class="btn btn-tool" data-card-widget="remove">
-                <i class="fas fa-times"></i>
-              </button>
+    
+    <form action="/suket/{{ suket.id }}/" method="post">
+      {% csrf_token %}
+      <!-- Content Header (Page header) -->
+      <section class="content-header">
+        <div class="container-fluid">
+          <div class="row mb-2">
+            <div class="col-sm-6">
+              <h1>Suket add</h1>
             </div>
           </div>
-          <!-- /.card-header -->
-          <div class="card-body">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="form-group">
-                  <label>Company</label>
-                  <select class="form-control select2" style="width: 100%;">
-                    <option selected="selected">Alabama</option>
-                    <option>Alaska</option>
-                    <option>California</option>
-                    <option>Delaware</option>
-                    <option>Tennessee</option>
-                    <option>Texas</option>
-                    <option>Washington</option>
-                  </select>
-                  <label>LHPP</label>
-                  <select class="form-control select2" style="width: 100%;">
-                    <option selected="selected">Alabama</option>
-                    <option>Alaska</option>
-                    <option>California</option>
-                    <option>Delaware</option>
-                    <option>Tennessee</option>
-                    <option>Texas</option>
-                    <option>Washington</option>
-                  </select>
-                </div>
-                <!-- /.form-group -->
-                <div class="form-group">
-                  <label>Date:</label>
-                    <div class="input-group date" id="reservationdate" data-target-input="nearest">
-                      <input type="text" class="form-control datetimepicker-input" data-target="#reservationdate">
-                      <div class="input-group-append" data-target="#reservationdate" data-toggle="datetimepicker">
-                          <div class="input-group-text"><i class="fa fa-calendar"></i></div>
-                      </div>
-                    </div>
-                    </div>
-                    <div class="col-sm-6">
-                      <!-- text input -->
-                      <div class="form-group">
-                        <label>Text</label>
-                        <input type="text" class="form-control" placeholder="Enter ...">
-                      </div>
-                    </div>
-                
-                
-                <!-- /.form-group -->
-              </div>
-              <!-- /.col -->
-              <div class="col-md-6">
-                <div class="form-group">
-                  <label>Multiple</label>
-                  <select class="select2" multiple="multiple" data-placeholder="Select a State" style="width: 100%;">
-                    <option>Alabama</option>
-                    <option>Alaska</option>
-                    <option>California</option>
-                    <option>Delaware</option>
-                    <option>Tennessee</option>
-                    <option>Texas</option>
-                    <option>Washington</option>
-                  </select>
-                </div>
-                <!-- /.form-group -->
-                <div class="form-group">
-                  <label>Disabled Result</label>
-                  <select class="form-control select2" style="width: 100%;">
-                    <option selected="selected">Alabama</option>
-                    <option>Alaska</option>
-                    <option disabled="disabled">California (disabled)</option>
-                    <option>Delaware</option>
-                    <option>Tennessee</option>
-                    <option>Texas</option>
-                    <option>Washington</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label>Disabled</label>
-                  <select class="form-control select2" disabled="disabled" style="width: 100%;">
-                    <option selected="selected">Alabama</option>
-                    <option>Alaska</option>
-                    <option>California</option>
-                    <option>Delaware</option>
-                    <option>Tennessee</option>
-                    <option>Texas</option>
-                    <option>Washington</option>
-                  </select>
-                  <h5>Custom Color Variants</h5>
-                  <div class="row">
-                    <div class="col-12 col-sm-6">
-                      <div class="form-group">
-                        <label>Minimal (.select2-danger)</label>
-                        <select class="form-control select2 select2-danger" data-dropdown-css-class="select2-danger" style="width: 100%;">
-                          <option selected="selected">Alabama</option>
-                          <option>Alaska</option>
-                          <option>California</option>
-                          <option>Delaware</option>
-                          <option>Tennessee</option>
-                          <option>Texas</option>
-                          <option>Washington</option>
-                        </select>
-                      </div>
-                      <div class="col-12 col-sm-6">
-                        <div class="form-group">
-                          <label>Multiple (.select2-purple)</label>
-                          <div class="select2-purple">
-                            <select class="select2" multiple="multiple" data-placeholder="Select a State" data-dropdown-css-class="select2-purple" style="width: 100%;">
-                              <option>Alabama</option>
-                              <option>Alaska</option>
-                              <option>California</option>
-                              <option>Delaware</option>
-                              <option>Tennessee</option>
-                              <option>Texas</option>
-                              <option>Washington</option>
-                            </select>
-                          </div>
+        </div><!-- /.container-fluid -->
+      </section>
+
+      <!-- Main content -->
+      <section class="content">
+        <div class="container-fluid">
+          <!-- SELECT2 EXAMPLE -->
+          <div class="card card-default">
+            <div class="card-body">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <!-- text input -->
+                    <label>Number</label>
+                    <input name="input_number" type="text" class="form-control" value="{{ suket.number }}" placeholder="Enter ...">
+
+                    <label>Name</label>
+                    <input name="input_name" type="text" class="form-control" value="{{ suket.name }}" placeholder="Enter ...">
+
+                    <!-- text input -->
+                    <label>Institusi</label>
+                    <input name="input_institusi" type="text" class="form-control" value="{{ suket.institusi }}" placeholder="Enter ...">
+                    
+                    <div class="form-group">
+                      <label>Tanggal:</label>
+                        <div class="input-group date" id="reservationdate" data-target-input="nearest">
+                            <input name="input_tanggal" value="{{ suket.tanggal }}" placeholder="Enter ..." type="text" class="form-control datetimepicker-input" data-target="#reservationdate">
+                            <div class="input-group-append" data-target="#reservationdate" data-toggle="datetimepicker">
+                                <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                            </div>
                         </div>
-                        <!-- /.form-group -->
-                      </div>
-                      <!-- /.form-group -->
                     </div>
-                </div>
-                <!-- /.form-group -->
-              </div>
-              <!-- /.col -->
-            </div>
-            <!-- /.row -->
+                    
+                    <div class="form-group">
+                      <label>Berlaku:</label>
+                        <div class="input-group date" id="reservationdate" data-target-input="nearest">
+                            <input name="input_berlaku" value="{{ suket.berlaku }}" placeholder="Enter ..." type="text" class="form-control datetimepicker-input" data-target="#reservationdate">
+                            <div class="input-group-append" data-target="#reservationdate" data-toggle="datetimepicker">
+                                <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                            </div>
+                        </div>
+                    </div>
 
-              <!-- /.col -->
-              <!-- /.col -->
+                    <!-- text input -->                  
+                    <div class="form-group">
+                      <label for="input_riksa">Riksa</label>                  
+                      <select name="input_riksa" class="form-control select2" style="width: 100%;">
+                      {% for riksa in riksas %}
+                        {% if riksa_id == riksa.id %}
+                        <option selected="{{ riksa.id }}">{{ riksa.id }} {{ riksa.name }}</option>
+                        <option disabled="{{ riksa.id }}">{{ riksa.id }} {{ riksa.name }}</option>
+                        {% endif %}
+                        <option value="{{ riksa.id }}">{{ riksa.id }} {{ riksa.name }}</option>
+                      {% endfor %}
+                      </select>
+                    </div>
+
+                    <!-- text input -->
+                    <label>File</label>
+                    <div class="form-group">
+                      currently: <a href="{{ suket.file }}/">{{ suket.file }}</a>
+                      <input name="input_file" type="file" class="form-control" value="{{ suket.file }}" placeholder="Enter ...">
+                    </div>                 
+                  </div>
+                  <!-- /.form-group -->
+                </div>
+              </div>
+              <!-- /.row -->
+              <div class="row">
+                <div class="submit-row">
+                  <input type="submit" value="Save" class="btn btn-primary" name="_save">
+                  <input type="submit" value="Save and add another" name="_addanother">
+                  <input type="submit" value="Save and continue editing" name="_continue"> 
+                  <input type="submit" value="Delete" class="btn btn-danger" name="_delete">
+                </div>
+              </div>
+              <!-- /.row -->
             </div>
-            <!-- /.row -->
+            <!-- /.card-body -->
+            
+            <div class="card-footer">
+              Visit <a href="https://select2.github.io/">Select2 documentation</a> for more examples and information about
+              the plugin.
+            </div>
           </div>
-          <!-- /.card-body -->
-          <div class="card-footer">
-            Visit <a href="https://select2.github.io/">Select2 documentation</a> for more examples and information about
-            the plugin.
-          </div>
+          <!-- /.card -->
         </div>
-        <!-- /.card -->
-      </div>
-    </section>
+      </section>
+    </form>
   </div>
   <!-- /.content-wrapper -->
 {% endblock content %}

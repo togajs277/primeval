@@ -37,7 +37,7 @@
   <!-- Content Wrapper. Contains page content -->
   <div class="content-wrapper">
     
-    <form action="/lhpp/{{ lhpp.id }}/change/" method="post">
+    <form action="/lhpp/{{ lhpp.id }}/" method="post">
       {% csrf_token %}
       <!-- Content Header (Page header) -->
       <section class="content-header">
@@ -61,22 +61,40 @@
                   <div class="form-group">
                     <!-- text input -->
                     <label>Number</label>
-                    <input id="number" type="text" class="form-control" value="{{ lhpp.number }}" placeholder="Enter ...">
+                    <input name="input_number" type="text" class="form-control" value="{{ lhpp.number }}" placeholder="Enter ...">
 
                     <label>Name</label>
-                    <input id="name" type="text" class="form-control" value="{{ lhpp.name }}" placeholder="Enter ...">
+                    <input name="input_name" type="text" class="form-control" value="{{ lhpp.name }}" placeholder="Enter ...">
+                    
+                    <label>Name Bidang</label>
+                    <input name="input_bidang" type="text" class="form-control" value="{{ lhpp.bidang_k3 }}" placeholder="Enter ...">
+                                           
+                    <div class="form-group">
+                      <label for="input_bidang">Bidang K3</label>
+                      <select name="input_bidang" class="form-control select2" style="width: 100%;">
+                        {% for bidang in bidangs %}
+                          {% if bidang.id == lhpp.bidang_k3_id %}
+                        <option selected="selected" value={{ bidang.id }}>{{ bidang.id }} {{ bidang.name }}</option>
+                          {% endif %}
+                        <option value={{ bidang.id }}>{{ bidang.id }} {{ bidang.name }}</option>
+                        {% endfor %}
+                      </select>
+                    </div>
 
                     <!-- text input -->
-                    <label>Bidang K3</label>
-                    <input id="bidang" type="text" class="form-control" value="{{ lhpp.bidang_k3 }}" placeholder="Enter ...">
-                    
-                    <!-- text input -->
                     <label>Objek</label>
-                    <input id="objek" type="text" class="form-control" value="{{ lhpp.objek }}" placeholder="Enter ...">
+                    <input name="input_objek" type="text" class="form-control" value="{{ lhpp.objek }}" placeholder="Enter ...">
                     
                     <!-- text input -->
                     <label>File</label>
-                    <input id="file" type="file" class="form-control" value="{{ lhpp.file }}" placeholder="Enter ...">
+                    <div class="form-group">
+                      <div>
+                        <p>
+                          currently: <a href="/lhpp_ref/{{ lhpp.file }}/">{{ lhpp.file }}</a>
+                        </p>
+                      </div>
+                      <input name="input_file" type="file" class="form-control" value="{{ lhpp.file }}" placeholder="Enter ...">
+                    </div>
                  
                   </div>
                   <!-- /.form-group -->
@@ -85,10 +103,10 @@
               <!-- /.row -->
               <div class="row">
                 <div class="submit-row">
-                  <input type="submit" value="Save" class="btn btn-primary" name="_save">
-                  <input type="submit" value="Save and add another" name="_addanother">
-                  <input type="submit" value="Save and continue editing" name="_continue"> 
-                  <input type="submit" value="Delete" class="btn btn-danger" name="_delete">
+                  <input type="submit" value="Save" class="btn btn-primary" name="btn_save">
+                  <input type="submit" value="Save and add another" name="btn_addanother">
+                  <input type="submit" value="Save and continue editing" name="btn_continue"> 
+                  <input type="submit" value="Delete" class="btn btn-danger" name="btn_delete">
                 </div>
               </div>
               <!-- /.row -->

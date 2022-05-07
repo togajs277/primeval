@@ -160,6 +160,9 @@ STATICFILES_DIRS = [
 # Absolute filesystem path to the directory that will hold user-uploaded files.
 # Example: "/var/www/example.com/media/"
 MEDIA_ROOT = BASE_DIR / 'media'
+# MEDIA_ROOT  = os.path.join(BASE_DIR, 'media')
+#MEDIA_URL = '/media/'
+MEDIA_URL = '/'
 
 # SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 

@@ -37,7 +37,7 @@
   <!-- Content Wrapper. Contains page content -->
   <div class="content-wrapper">
     
-    <form action="/riksa/{{ riksa.id }}/change/" method="post">
+    <form action="/riksa/{{ riksa.id }}/" method="post">
       {% csrf_token %}
       <!-- Content Header (Page header) -->
       <section class="content-header">
@@ -80,14 +80,22 @@
                       </select>
                     </div>
 
-                    <!-- text input -->
-                    <label>Tanggal</label>
-                    <input name="input_tanggal" type="text" class="form-control" value="{{ riksa.tanggal }}" placeholder="Enter ...">
-                    
+                    <div class="form-group">
+                      <label>Tanggal:</label>
+                        <div class="input-group date" id="reservationdate" data-target-input="nearest">
+                            <input name="input_tanggal" value="{{ riksa.tanggal }}" placeholder="Enter ..." type="text" class="form-control datetimepicker-input" data-target="#reservationdate">
+                            <div class="input-group-append" data-target="#reservationdate" data-toggle="datetimepicker">
+                                <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- text input -->
                     <label>File</label>
-                    <input name="input_file" type="file" class="form-control" value="{{ riksa.file }}" placeholder="Enter ...">
-                 
+                    <div class="form-group">
+                      currently: <a href="{{ riksa.file }}/">{{ riksa.file }}</a>
+                      <input name="input_file" type="file" class="form-control" value="{{ riksa.file }}" placeholder="Enter ...">
+                    </div>                 
                   </div>
                   <!-- /.form-group -->
                 </div>
