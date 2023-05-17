@@ -17,9 +17,10 @@ from django.urls import path, include
 from django.contrib import admin
 from django.contrib.auth import views as auth_views
 #from users import views as user_views
+from . import views
 
 urlpatterns = [
-    path('', include('core.urls')),
+#    path('', include('core.urls')),
 #    path('admin/', admin.site.urls, name='admin'),
 #    path("accounts/", include("django.contrib.auth.urls")),
 
@@ -27,7 +28,16 @@ urlpatterns = [
 #    path('login/', auth_views.LoginView.as_view(template_name="accounts/login.html"), name='login'),
 #    path('logout/', auth_views.LogoutView.as_view(template_name="accounts/logout.html"), name='logout'),
 
+    path('', views.home_view, name='home'),
+    path('bidangk3', include('bidangk3s.urls')),
+    path('company', include('companies.urls')),
+    path('equipment', include('equipments.urls')),
+    path('lhpp', include('lhpps.urls')),
+    path('riksa', include('riksas.urls')),
+    path('suket', include('sukets.urls')),
+
+    path('admin/', admin.site.urls),
+    path('accounts/', include('django.contrib.auth.urls')), 
+
 ]
-
-
 

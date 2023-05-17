@@ -39,11 +39,16 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    'core.apps.CoreConfig',
-#    'equipment_list.apps.EquipmentListConfig',
-#    'lhpp.apps.LhppConfig',
-#    'riksa.apps.RiksaConfig',
+    'django_extensions',
 
+    'bidangk3s.apps.Bidangk3Config',
+    'companies.apps.CompanyConfig',
+    'equipments.apps.EquipmentConfig',
+    'lhpps.apps.LhppConfig',
+    'riksas.apps.RiksaConfig',
+    'sukets.apps.SuketConfig',
+
+#    'core.apps.CoreConfig',
 #    'users.apps.UsersConfig',
 ]
 
@@ -149,7 +154,7 @@ STATIC_URL = 'static/adminlte/'
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.0/ref/settings/#default-auto-field
 
-DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+#DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 STATICFILES_DIRS = [
     BASE_DIR / "static/adminlte/",

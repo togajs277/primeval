@@ -7,7 +7,7 @@
         <a href="/" class="nav-link">Home</a>
       </li>
       <li class="nav-item d-none d-sm-inline-block">
-        <a href="/template" class="nav-link">Template</a>
+        <a href="/bidangk3" class="nav-link">Bidang K3</a>
       </li>
       <li class="nav-item d-none d-sm-inline-block">
         <a href="/company" class="nav-link">Company</a>
@@ -27,7 +27,7 @@
 
       {% if user.is_authenticated %}
       <li class="nav-item d-none d-sm-inline-block">
-        <a href="/logout" class="nav-link">Logout</a>
+        <a href="{% url 'logout' %}?next={{next}}" class="nav-link">Logout</a>
       </li>
       
       {% else %}
@@ -35,7 +35,7 @@
         <a href="/register" class="nav-link">Register</a>
       </li>
       <li class="nav-item d-none d-sm-inline-block">
-        <a href="/login" class="nav-link">Login</a>
+        <a href="{% url 'login' %}?next={{next}}" class="nav-link">Login</a>
       </li>
       {% endif %}
 
